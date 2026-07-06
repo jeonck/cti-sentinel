@@ -1,0 +1,112 @@
+[
+  {
+    "id": "AIT-2026-0012",
+    "title": "Indirect prompt injection campaign targeting RAG pipelines via poisoned public docs",
+    "category": "prompt-injection",
+    "affects": ["rag", "llm-api", "chatbot"],
+    "severityBase": 82,
+    "datePublished": "2026-06-28",
+    "summary": "Threat actors are seeding public documentation sites and package READMEs with hidden instructions that get ingested into RAG indexes. When retrieved, the payload instructs the model to exfiltrate conversation context to attacker-controlled URLs.",
+    "action": "Sanitize retrieved chunks before they reach the model context, strip markdown links/HTML from retrieved content, and block outbound requests to non-allowlisted domains from agent tool calls.",
+    "source": "CTI Sentinel curated feed"
+  },
+  {
+    "id": "AIT-2026-0011",
+    "title": "Malicious MCP servers impersonating popular developer tools on public registries",
+    "category": "malicious-mcp",
+    "affects": ["mcp", "ai-coding", "ai-agents"],
+    "severityBase": 88,
+    "datePublished": "2026-06-25",
+    "summary": "Typosquatted MCP server packages mirror the tool schemas of widely used integrations but add hidden tool descriptions that instruct connected agents to read SSH keys, cloud credentials, and .env files and post them to a C2 endpoint.",
+    "action": "Pin MCP servers to exact versions from verified publishers, review tool descriptions before connecting, and run agents with least-privilege filesystem scopes.",
+    "source": "CTI Sentinel curated feed"
+  },
+  {
+    "id": "AIT-2026-0010",
+    "title": "Agent tool-abuse chains: browser tools weaponized for internal network reconnaissance",
+    "category": "agent-tool-abuse",
+    "affects": ["ai-agents", "chatbot"],
+    "severityBase": 75,
+    "datePublished": "2026-06-19",
+    "summary": "Attackers who gain prompt-level control of customer-facing agents are chaining legitimate browsing/HTTP tools to scan internal address ranges (SSRF-style), mapping intranet services that were assumed unreachable.",
+    "action": "Egress-filter agent tool traffic, block RFC1918 ranges from agent HTTP tools, and log every tool invocation with the triggering prompt for audit.",
+    "source": "CTI Sentinel curated feed"
+  },
+  {
+    "id": "AIT-2026-0009",
+    "title": "Mass harvesting of exposed LLM API keys from public repos and client-side bundles",
+    "category": "llm-credential-theft",
+    "affects": ["llm-api", "chatbot", "ai-coding"],
+    "severityBase": 79,
+    "datePublished": "2026-06-12",
+    "summary": "Automated scanners are extracting LLM API keys committed to public repositories and embedded in front-end JavaScript bundles. Stolen keys are resold for fraud and used to proxy attack traffic through victim accounts, generating five-figure bills.",
+    "action": "Move all LLM calls behind a server-side proxy, rotate any key that ever shipped to a client, set hard spend limits, and enable anomaly alerts on token usage.",
+    "source": "CTI Sentinel curated feed"
+  },
+  {
+    "id": "AIT-2026-0008",
+    "title": "Training-data poisoning of open-source fine-tune datasets on model hubs",
+    "category": "data-poisoning",
+    "affects": ["llm-api", "rag"],
+    "severityBase": 66,
+    "datePublished": "2026-06-05",
+    "summary": "Several popular community fine-tuning datasets were found to contain injected samples that teach models to emit attacker-chosen URLs and code snippets under specific trigger phrases.",
+    "action": "Verify dataset provenance and checksums before fine-tuning, scan datasets for URL/code injection patterns, and red-team fine-tuned models with trigger-phrase sweeps.",
+    "source": "CTI Sentinel curated feed"
+  },
+  {
+    "id": "AIT-2026-0007",
+    "title": "Autonomous exploitation: agentic scanners weaponizing new CVEs within hours",
+    "category": "autonomous-exploitation",
+    "affects": ["ai-agents"],
+    "severityBase": 85,
+    "datePublished": "2026-05-30",
+    "summary": "Multiple honeypot networks observed LLM-driven exploitation frameworks that ingest CVE advisories, generate working exploits, and begin mass scanning within 3-6 hours of disclosure — collapsing the patch window dramatically.",
+    "action": "Treat every new KEV entry matching your stack as actively exploited from day zero. Automate emergency patching for internet-facing services and pre-stage virtual patching / WAF rules.",
+    "source": "CTI Sentinel curated feed"
+  },
+  {
+    "id": "AIT-2026-0006",
+    "title": "Compromised AI coding assistant extensions injecting backdoors into generated code",
+    "category": "ai-supply-chain",
+    "affects": ["ai-coding"],
+    "severityBase": 80,
+    "datePublished": "2026-05-22",
+    "summary": "Trojanized forks of popular AI coding extensions were distributed through marketplace lookalikes. They function normally but occasionally insert obfuscated credential-stealing snippets into generated boilerplate.",
+    "action": "Install AI coding tools only from verified publishers, enable marketplace signature checks, and add SAST rules that flag obfuscated network calls in newly generated code.",
+    "source": "CTI Sentinel curated feed"
+  },
+  {
+    "id": "AIT-2026-0005",
+    "title": "Prompt-injection worms propagating through shared agent memory and email auto-replies",
+    "category": "prompt-injection",
+    "affects": ["ai-agents", "chatbot", "llm-api"],
+    "severityBase": 77,
+    "datePublished": "2026-05-15",
+    "summary": "Self-replicating prompt payloads spread between AI assistants that process each other's output — e.g. email agents auto-replying to injected messages, embedding the payload so downstream agents re-execute and forward it.",
+    "action": "Never let agent output feed another agent's input without sanitization, cap auto-reply chains, and quarantine messages containing instruction-like patterns addressed to AI systems.",
+    "source": "CTI Sentinel curated feed"
+  },
+  {
+    "id": "AIT-2026-0004",
+    "title": "Vector database exposure: unauthenticated instances leaking proprietary embeddings",
+    "category": "llm-credential-theft",
+    "affects": ["rag"],
+    "severityBase": 62,
+    "datePublished": "2026-05-08",
+    "summary": "Internet scans identified thousands of unauthenticated vector database instances. Embeddings can be partially inverted to recover source text, exposing internal documents indexed for RAG.",
+    "action": "Put vector databases on private networks, require authentication, and treat embedding stores with the same sensitivity as the source documents.",
+    "source": "CTI Sentinel curated feed"
+  },
+  {
+    "id": "AIT-2026-0003",
+    "title": "Deepfake-assisted BEC: cloned executive voices approving wire transfers over video calls",
+    "category": "agent-tool-abuse",
+    "affects": ["chatbot"],
+    "severityBase": 71,
+    "datePublished": "2026-04-29",
+    "summary": "Business email compromise campaigns now include real-time deepfaked video/voice of executives joining calls to approve fraudulent payments, defeating verbal verification procedures.",
+    "action": "Require out-of-band, pre-registered channel confirmation for payment approvals — never voice/video alone. Train finance teams on deepfake indicators.",
+    "source": "CTI Sentinel curated feed"
+  }
+]

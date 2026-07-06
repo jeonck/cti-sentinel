@@ -1,0 +1,138 @@
+{
+  "title": "CISA KEV (bundled fallback sample)",
+  "dateReleased": "2026-06-30",
+  "vulnerabilities": [
+    {
+      "cveID": "CVE-2026-21412",
+      "vendorProject": "Microsoft",
+      "product": "Windows",
+      "vulnerabilityName": "Microsoft Windows SmartScreen Security Feature Bypass Vulnerability",
+      "dateAdded": "2026-06-26",
+      "shortDescription": "Microsoft Windows SmartScreen contains a security feature bypass that allows attackers to execute files without reputation checks.",
+      "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+      "dueDate": "2026-07-17",
+      "knownRansomwareCampaignUse": "Known"
+    },
+    {
+      "cveID": "CVE-2026-20281",
+      "vendorProject": "Cisco",
+      "product": "IOS XE",
+      "vulnerabilityName": "Cisco IOS XE Web UI Privilege Escalation Vulnerability",
+      "dateAdded": "2026-06-24",
+      "shortDescription": "Cisco IOS XE Web UI contains a privilege escalation vulnerability allowing unauthenticated remote attackers to create admin accounts.",
+      "requiredAction": "Apply updates per vendor instructions.",
+      "dueDate": "2026-07-15",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-27997",
+      "vendorProject": "Fortinet",
+      "product": "FortiOS",
+      "vulnerabilityName": "Fortinet FortiOS SSL-VPN Heap-Based Buffer Overflow Vulnerability",
+      "dateAdded": "2026-06-20",
+      "shortDescription": "Fortinet FortiOS SSL-VPN contains a heap-based buffer overflow that may allow remote code execution via crafted requests.",
+      "requiredAction": "Apply updates per vendor instructions.",
+      "dueDate": "2026-07-11",
+      "knownRansomwareCampaignUse": "Known"
+    },
+    {
+      "cveID": "CVE-2026-24919",
+      "vendorProject": "Check Point",
+      "product": "Quantum Security Gateways",
+      "vulnerabilityName": "Check Point Quantum Security Gateways Information Disclosure Vulnerability",
+      "dateAdded": "2026-06-15",
+      "shortDescription": "Check Point Quantum Security Gateways contain an information disclosure vulnerability allowing reading of sensitive files on VPN-enabled gateways.",
+      "requiredAction": "Apply hotfix per vendor instructions.",
+      "dueDate": "2026-07-06",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-22515",
+      "vendorProject": "Atlassian",
+      "product": "Confluence Data Center and Server",
+      "vulnerabilityName": "Atlassian Confluence Broken Access Control Vulnerability",
+      "dateAdded": "2026-06-10",
+      "shortDescription": "Atlassian Confluence Data Center and Server contain a broken access control vulnerability allowing creation of unauthorized administrator accounts.",
+      "requiredAction": "Apply updates per vendor instructions.",
+      "dueDate": "2026-07-01",
+      "knownRansomwareCampaignUse": "Known"
+    },
+    {
+      "cveID": "CVE-2026-21887",
+      "vendorProject": "Ivanti",
+      "product": "Connect Secure and Policy Secure",
+      "vulnerabilityName": "Ivanti Connect Secure Command Injection Vulnerability",
+      "dateAdded": "2026-06-05",
+      "shortDescription": "Ivanti Connect Secure and Policy Secure contain a command injection vulnerability allowing authenticated administrators to execute arbitrary commands.",
+      "requiredAction": "Apply updates per vendor instructions.",
+      "dueDate": "2026-06-26",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-3400",
+      "vendorProject": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "vulnerabilityName": "Palo Alto Networks PAN-OS Command Injection Vulnerability",
+      "dateAdded": "2026-05-28",
+      "shortDescription": "Palo Alto Networks PAN-OS GlobalProtect contains a command injection vulnerability enabling unauthenticated remote code execution as root.",
+      "requiredAction": "Apply updates per vendor instructions.",
+      "dueDate": "2026-06-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-4966",
+      "vendorProject": "Citrix",
+      "product": "NetScaler ADC and Gateway",
+      "vulnerabilityName": "Citrix NetScaler ADC and Gateway Buffer Overflow Vulnerability",
+      "dateAdded": "2026-05-20",
+      "shortDescription": "Citrix NetScaler ADC and Gateway contain a buffer overflow allowing sensitive memory disclosure including session tokens.",
+      "requiredAction": "Apply updates per vendor instructions.",
+      "dueDate": "2026-06-10",
+      "knownRansomwareCampaignUse": "Known"
+    },
+    {
+      "cveID": "CVE-2026-22986",
+      "vendorProject": "VMware",
+      "product": "vCenter Server",
+      "vulnerabilityName": "VMware vCenter Server Remote Code Execution Vulnerability",
+      "dateAdded": "2026-05-12",
+      "shortDescription": "VMware vCenter Server contains a heap-overflow vulnerability in the DCERPC protocol implementation allowing remote code execution.",
+      "requiredAction": "Apply updates per vendor instructions.",
+      "dueDate": "2026-06-02",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-6387",
+      "vendorProject": "OpenBSD",
+      "product": "OpenSSH",
+      "vulnerabilityName": "OpenSSH Signal Handler Race Condition (Linux distributions)",
+      "dateAdded": "2026-05-05",
+      "shortDescription": "OpenSSH on glibc-based Linux systems contains a signal handler race condition allowing unauthenticated remote code execution as root.",
+      "requiredAction": "Apply updates per vendor instructions.",
+      "dueDate": "2026-05-26",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-26169",
+      "vendorProject": "Microsoft",
+      "product": "Windows Error Reporting",
+      "vulnerabilityName": "Microsoft Windows Error Reporting Service Privilege Escalation Vulnerability",
+      "dateAdded": "2026-04-28",
+      "shortDescription": "Microsoft Windows Error Reporting Service contains an improper privilege management vulnerability allowing SYSTEM privilege escalation.",
+      "requiredAction": "Apply updates per vendor instructions.",
+      "dueDate": "2026-05-19",
+      "knownRansomwareCampaignUse": "Known"
+    },
+    {
+      "cveID": "CVE-2026-1709",
+      "vendorProject": "Google",
+      "product": "Chromium V8",
+      "vulnerabilityName": "Google Chromium V8 Type Confusion Vulnerability",
+      "dateAdded": "2026-04-20",
+      "shortDescription": "Google Chromium V8 contains a type confusion vulnerability allowing remote code execution via crafted HTML pages.",
+      "requiredAction": "Apply updates per vendor instructions.",
+      "dueDate": "2026-05-11",
+      "knownRansomwareCampaignUse": "Unknown"
+    }
+  ]
+}
